@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Addendum Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Add a Boss</h1>
+    <nav id="navbar-main">
+        <ul>
+            <li><a href="index.html">Main Article</a></li>
+            <li><a href="pageone.html">Boss Table</a></li>
+        </ul>
+    </nav>
+
+    <form id="add-boss-form">
+        <label for="boss-name">Boss Name:</label>
+        <input type="text" id="boss-name" name="boss-name" required>
+        <br>
+
+        <label>Boss Type:</label>
+        <div>
+            <input type="radio" id="mini-boss" name="boss-type" value="mini-boss" required>
+            <label for="mini-boss">Mini Boss</label>
+            <input type="radio" id="full-boss" name="boss-type" value="full-boss">
+            <label for="full-boss">Full Boss</label>
+        </div>
+        <br>
+
+        <label for="stage-fought">Stage Fought:</label>
+        <select id="stage-fought" name="stage-fought" required>
+            <option value="">Select stage...</option>
+            <option value="early">Early Game</option>
+            <option value="mid">Mid Game</option>
+            <option value="late">Late Game</option>
+        </select>
+        <br>
+
+        <label for="good-qualities">Good Qualities:</label>
+        <textarea id="good-qualities" name="good-qualities" rows="4" required></textarea>
+        <br>
+
+        <label for="boss-quality">Boss Quality (1-10):</label>
+        <input type="range" id="boss-quality" name="boss-quality" min="1" max="10" value="5" oninput="document.getElementById('quality-value').textContent = this.value;">
+        <span id="quality-value">5</span>
+        <br>
+
+        <button type="submit">Submit</button>
+</body>
+</html>
