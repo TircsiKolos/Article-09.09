@@ -1,0 +1,105 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f8ff;
+    margin: 0;
+    padding: 0;
+    flex-shrink: 0;
+}
+
+#navbar-main ul {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    background-color: beige;
+    border: 2px solid black;
+    justify-content: center;
+}
+
+#navbar-main li {
+    margin-right: 20px;
+    font-size: 25px;
+    text-align: center;
+}
+
+#navbar-main a {
+    text-decoration: none;
+    color: crimson;
+    font-weight: bold;
+}
+
+h1 {
+    text-align: center;
+    font-size: 40px;
+    color: darkblue;
+    text-shadow: 2px 2px 4px lightgray;
+}
+
+#disclaimer {
+    font-size: 15px;
+    color: darkred;
+    text-align: center;
+    margin-top: 20px;
+}
+
+#boss-list li {
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 600px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    list-style: none;
+}
+
+#boss-list h2 {
+    text-align: center;
+}
+
+#boss-list img {
+    display: block;
+    margin: 10px auto;
+    border-radius: 8px;
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+}
+
+#boss-table {
+    margin: 30px auto;
+    border-collapse: collapse;
+    width: 80%;
+}
+
+#boss-table td{
+    border: 1px solid #ccc; 
+    padding: 10px;
+    background-color: gainsboro;
+}
+
+#boss-table th {
+    background-color: pink;
+    border: 1px solid #ccc; 
+    padding: 10px;
+}
+
+#add-boss-form {
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 200px;
+    height: fit-content;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+#add-boss-form input, #add-boss-form select, #add-boss-form textarea, #add-boss-form span {
+    display: block;
+    margin-bottom: 10px;
+}
+
+#add-boss-form div{
+    display: flex;
+}
